@@ -1,0 +1,39 @@
+{
+  "name": "red-virtual-web-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc && eslint \"**/*.ts*\""
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.85.5",
+    "api-client": "*",
+    "auth": "*",
+    "domain-clean": "*",
+    "excel-manager": "*",
+    "http-client": "*",
+    "next": "14.1.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.52.1",
+    "pdf-manager": "*",
+    "string": "*",
+    "translations": "*",
+    "ui": "*",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "8.57.0",
+    "eslint-config-custom": "*",
+    "eslint-config-next": "15.0.0-rc.0",
+    "tailwindcss": "3.4.4",
+    "tsconfig": "*",
+    "typescript": "^5.5.3"
+  }
+}

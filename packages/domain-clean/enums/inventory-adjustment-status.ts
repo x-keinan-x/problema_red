@@ -1,0 +1,5 @@
+export enum InventoryAdjustmentStatus {
+  PENDING_VALIDATION = 'PENDING_VALIDATION',
+  VALIDATED = 'VALIDATED',
+  REJECTED = 'REJECTED',
+}

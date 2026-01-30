@@ -1,0 +1,6 @@
+export enum SocialOrganizationStatus {
+  ENABLED = 'ENABLED',
+  DISABLED = 'DISABLED',
+  SPONSORING = 'SPONSORING',
+  PENDING_APPROVAL = 'PENDING_APPROVAL',
+}

@@ -1,0 +1,6 @@
+export enum DistributionChannel {
+  SAN_BERNARDO_WAREHOUSE = 'SAN_BERNARDO_WAREHOUSE',
+  SOCIAL_PANTRY = 'SOCIAL_PANTRY',
+  EMERGENCY = 'EMERGENCY',
+  RDT = 'RDT',
+}

@@ -1,0 +1,7 @@
+export enum ItemsGroupStatus {
+  CREATED = 'CREATED',
+  PRE_ASSIGNED = 'PRE_ASSIGNED',
+  ASSIGNED = 'ASSIGNED',
+  DELIVERED = 'DELIVERED',
+  CANCELED = 'CANCELED',
+}

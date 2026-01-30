@@ -1,0 +1,26 @@
+import { OfferorStore } from 'database/schema'
+
+export const offerorStoreColumnsMapper: Record<keyof OfferorStore, string> = {
+  id: 'ID',
+  displayId: 'Código',
+  offerorId: 'ID Oferente',
+  recursiveModelId: 'ID Modelo recursivo',
+  name: 'Nombre',
+  status: 'Estado',
+  internalCode: 'Código Interno',
+  addressStreet: 'Calle',
+  addressNumber: 'Número',
+  addressNotes: 'Notas de Dirección',
+  commune: 'Comuna',
+  region: 'Región',
+  coordLat: 'Latitud',
+  coordLng: 'Longitud',
+  retirementSchedule: 'Horario de Retiro',
+  retirementNotes: 'Notas de Retiro',
+  indeterminateReason: 'Razón Indeterminada',
+  createdAt: 'Fecha de Creación',
+  updatedAt: 'Fecha de Actualización',
+  deletedAt: 'Fecha de Eliminación',
+  deletedBy: 'Eliminado por',
+  deletedReason: 'Razón de Eliminación',
+}

@@ -1,0 +1,4 @@
+{
+  "extends": "tsconfig/internal-package.json",
+  "exclude": ["node_modules", "seeds/offeror-skus.ts"]
+}

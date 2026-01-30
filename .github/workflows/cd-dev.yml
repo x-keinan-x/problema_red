@@ -1,0 +1,16 @@
+name: Deploy dev
+
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  trigger-red-virtual-web-app-deployment-hook:
+    runs-on: ubuntu-latest
+    env:
+      RED_VIRTUAL_WEB_APP_DEVELOPMENT_DEPLOYMENT_HOOK: ${{ vars.RED_VIRTUAL_WEB_APP_DEVELOPMENT_DEPLOYMENT_HOOK }}
+    steps:
+      - name: Trigger Red Virtual Web App development deployment hook of vercel
+        run: |
+          curl $RED_VIRTUAL_WEB_APP_DEVELOPMENT_DEPLOYMENT_HOOK

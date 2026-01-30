@@ -1,0 +1,8 @@
+export enum SocialOrganizationRequestStatus {
+  SENT = 'SENT',
+  PRE_APPROVED = 'PRE_APPROVED',
+  DOCUMENTATION = 'DOCUMENTATION',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+  INACTIVE = 'INACTIVE',
+}

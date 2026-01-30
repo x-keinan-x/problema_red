@@ -1,0 +1,11 @@
+{
+  "name": "api-client",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "dependencies": {
+    "http-client": "*"
+  },
+  "devDependencies": {
+    "tsconfig": "*"
+  }
+}

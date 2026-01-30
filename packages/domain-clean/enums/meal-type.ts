@@ -1,0 +1,8 @@
+export enum MealType {
+  BREAKFAST = 'BREAKFAST',
+  LUNCH = 'LUNCH',
+  SNACK = 'SNACK',
+  DINNER = 'DINNER',
+  TEATIME = 'TEATIME',
+  PET_FOOD = 'PET_FOOD',
+}

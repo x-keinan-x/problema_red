@@ -1,0 +1,5 @@
+export enum UserStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+  PENDING_PASSWORD = 'PENDING_PASSWORD',
+}

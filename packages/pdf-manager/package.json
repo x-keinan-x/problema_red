@@ -1,0 +1,17 @@
+{
+  "name": "pdf-manager",
+  "version": "1.0.0",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "lint": "tsc && eslint \"**/*.ts*\""
+  },
+  "devDependencies": {
+    "@types/handlebars": "^4.1.0",
+    "tsconfig": "1.0.0"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.8",
+    "puppeteer": "^24.15.0"
+  }
+}

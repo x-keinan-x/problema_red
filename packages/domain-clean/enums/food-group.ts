@@ -1,0 +1,4 @@
+export enum FoodGroup {
+  SUBSTITUTE = 'SUBSTITUTE',
+  COMPLEMENTARY = 'COMPLEMENTARY',
+}

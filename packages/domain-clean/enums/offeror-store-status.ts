@@ -1,0 +1,6 @@
+export enum OfferorStoreStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+  POTENTIAL = 'POTENTIAL',
+  INDETERMINATE = 'INDETERMINATE',
+}

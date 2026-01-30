@@ -1,0 +1,15 @@
+{
+  "name": "excel-manager",
+  "version": "1.0.0",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "lint": "tsc && eslint \"**/*.ts*\""
+  },
+  "devDependencies": {
+    "tsconfig": "1.0.0"
+  },
+  "dependencies": {
+    "xlsx-js-style": "^1.2.0"
+  }
+}

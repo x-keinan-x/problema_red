@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    { "path": "/api/cron/delete-users", "schedule": "0 12 * * *" },
+    { "path": "/api/cron/process-request-inactivity", "schedule": "0 12 * * *" },
+    { "path": "/api/cron/process-consumption-guides", "schedule": "0 12 * * *" },
+    { "path": "/api/cron/alert-products-expiring-in-next-days", "schedule": "0 5 * * *" }
+  ]
+}

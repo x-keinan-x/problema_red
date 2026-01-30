@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --disable: 216 12% 84%;
+    --border: 240 6% 90%;
+    --border-secondary: 278 31% 68%;
+
+    --primary: 278 51% 32%;
+    --primary-foreground: 0 0% 15%;
+    --secondary: 278 31% 68%;
+    --secondary-foreground: 0 0% 32%;
+
+    --secondary-background: 276 50% 92%;
+
+    --primary-hover: 278 54% 26%;
+
+    --text: 0 0% 15%;
+    --secondary-text: 0 0% 32%;
+
+    --black: 0 0% 0%;
+    --white: 0 0% 100%;
+
+    --rda-100: 276, 50%, 92%;
+    --rda-200: 273, 49%, 83%;
+    --rda-300: 273, 46%, 77%;
+    --rda-500: 275, 45%, 40%;
+    --rda-800: 279, 54%, 19%;
+
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: 240 6% 90%;
+    --sidebar-ring: oklch(0.708 0 0);
+    --sidebar-popover-width: 288;
+
+    --success: 138 76% 97%;
+    --success-foreground: 145 100% 25%;
+    --warning: 55 92% 95%;
+    --warning-foreground: 34 100% 33%;
+
+    --inactive: 359 100% 70%;
+    --suspended: 44 100% 50%;
+    --closed: 357 100% 45%;
+    --active: 160 100% 37%;
+
+    --foreground: 0 0% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15%;
+    --muted: 0 0% 91%;
+    --muted-foreground: 0 0% 43%;
+    --accent: 0 0% 91%;
+    --accent-foreground: 0 0% 24%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 96%;
+    --input: 0 0% 82%;
+    --ring: 278 51% 32%;
+    --radius: 0.5rem;
+    --footer: 200 63% 15%;
+    --navbar-height: 70px;
+    --authenticated: 0 0% 96%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

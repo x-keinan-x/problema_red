@@ -1,0 +1,20 @@
+import { pgEnum } from 'drizzle-orm/pg-core'
+
+export const regionEnum = pgEnum('region', [
+  'ARICA_Y_PARINACOTA',
+  'TARAPACA',
+  'ANTOFAGASTA',
+  'ATACAMA',
+  'COQUIMBO',
+  'VALPARAISO',
+  'METROPOLITANA_DE_SANTIAGO',
+  'LIBERTADOR_GENERAL_BERNARDO_O_HIGGINS',
+  'MAULE',
+  'NUBLE',
+  'BIOBIO',
+  'ARAUCANIA',
+  'LOS_RIOS',
+  'LOS_LAGOS',
+  'AYSEN_DEL_GENERAL_CARLOS_IBANEZ_DEL_CAMPO',
+  'MAGALLANES_Y_DE_LA_ANTARTICA_CHILENA',
+])
